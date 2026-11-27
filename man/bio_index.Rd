@@ -61,7 +61,7 @@ The function automatically filters taxa with zero values in the selected trait c
 }
 \examples{
 
-Example 1
+# Example 1
  data(mi_prin)
  mi_prin <- mi_prin[1:10, 1:5]
  mi_prin
@@ -69,7 +69,7 @@ Example 1
  data_agr <- aggregate_taxa(data_bio)
  bio_index(x = data_agr)
 
-Example 2
+# Example 2
  set.seed(16)
  t_db <- data.frame(Taxa = mi_prin$Taxa,
                     a_1 = runif(length(mi_prin$Taxa)),

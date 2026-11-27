@@ -27,27 +27,27 @@
 #'
 #' @examples
 #'
-#' Example 1
-#'  data(mi_prin)
-#'  mi_prin <- mi_prin[1:10, 1:5]
-#'  mi_prin
-#'  data_bio <- as_biomonitor(mi_prin)
-#'  data_agr <- aggregate_taxa(data_bio)
-#'  bio_index(x = data_agr)
+#' # Example 1
+#' data(mi_prin)
+#' mi_prin <- mi_prin[1:10, 1:5]
+#' mi_prin
+#' data_bio <- as_biomonitor(mi_prin)
+#' data_agr <- aggregate_taxa(data_bio)
+#' bio_index(x = data_agr)
 #'
-#' Example 2
-#'  set.seed(16)
-#'  t_db <- data.frame(Taxa = mi_prin$Taxa,
-#'                     a_1 = runif(length(mi_prin$Taxa)),
-#'                     b_1 = runif(length(mi_prin$Taxa)),
-#'                     c_1 = runif(length(mi_prin$Taxa)),
-#'                     a_2 = runif(length(mi_prin$Taxa)),
-#'                     b_2 = runif(length(mi_prin$Taxa)),
-#'                     c_2 = runif(length(mi_prin$Taxa)),
-#'                     d_2 = runif(length(mi_prin$Taxa)))
-#'  bio_index(x = data_agr, num = "a_1", den = c("b_1", "c_1"),
-#'            index = "custom", col_blocks = 3, trait_db = t_db,
-#'            col_order = c("a_1", "b_1", "c_1"))
+#' # Example 2
+#' set.seed(16)
+#' t_db <- data.frame(Taxa = mi_prin$Taxa,
+#'                    a_1 = runif(length(mi_prin$Taxa)),
+#'                    b_1 = runif(length(mi_prin$Taxa)),
+#'                    c_1 = runif(length(mi_prin$Taxa)),
+#'                    a_2 = runif(length(mi_prin$Taxa)),
+#'                    b_2 = runif(length(mi_prin$Taxa)),
+#'                    c_2 = runif(length(mi_prin$Taxa)),
+#'                    d_2 = runif(length(mi_prin$Taxa)))
+#' bio_index(x = data_agr, num = "a_1", den = c("b_1", "c_1"),
+#'           index = "custom", col_blocks = 3, trait_db = t_db,
+#'           col_order = c("a_1", "b_1", "c_1"))
 #'
 #' @seealso \code{\link{assign_traits}}, \code{\link{average_traits}}, \code{\link{fuzzy_trait_ratio}}
 #' @export
